@@ -1,0 +1,2 @@
+**# Welcome to the Missing-Persons-Database wiki!**
+> This light-weight JavaScript Database App allows anyone to very quickly learn how to ADD, DELETE, MOVE, SEARCH, EDIT, records and so much more! This app was originally designed for law enforcement in mind to help solve criminal cases.
